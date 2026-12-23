@@ -1,0 +1,20 @@
+.secu{padding:calc(120*var(--u)) calc(96*var(--u))}
+.secu h2{font-size:calc(60*var(--u));font-weight:700;margin-bottom:calc(60*var(--u))}
+.secu-pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(30*var(--u))}
+.secu button{font:inherit;cursor:pointer;border:1px solid var(--accent)}
+.secu-pad{aspect-ratio:1;border-radius:50%;background:#fff;color:var(--accent);font-size:calc(48*var(--u)) !important;transition:transform .12s,box-shadow .12s}
+.secu-pad[aria-pressed="true"]{background:var(--accent);color:#fff}
+.secu-pad.sonando{transform:scale(1.06);box-shadow:0 0 0 calc(16*var(--u)) rgba(43,59,255,.25)}
+.secu-controles{display:flex;flex-wrap:wrap;align-items:center;gap:calc(50*var(--u));margin-top:calc(60*var(--u))}
+.secu-play{background:#fff;color:var(--accent);padding:.7em 1.6em;border-radius:99px}
+.secu label{display:flex;align-items:center;gap:1em}
+.secu input{accent-color:var(--accent)}
+.secu-ahora{margin-top:calc(40*var(--u));min-height:2.5em}
+.secu-ahora a{color:var(--accent);text-decoration:underline}
+.secu :focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+.franja.sonando img{opacity:1}
+@media (max-width:1024px){
+  .secu{padding:calc(80*var(--u)) calc(40*var(--u))}
+  .secu h2{font-size:calc(46*var(--u))}
+  .secu-pasos{gap:calc(20*var(--u))}
+}
